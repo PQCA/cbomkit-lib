@@ -1,5 +1,11 @@
 # CBOMkit-lib
 
+> [!WARNING]
+> **CBOMkit-lib is deprecated and no longer maintained.**
+> Use [sonar-cryptography-lib](https://github.com/cbomkit/sonar-cryptography/tree/main/sonar-cryptography-lib)
+> (`com.ibm:sonar-cryptography-lib`) instead of `org.pqca:cbomkit-lib`.
+> The documentation below is kept for historical reference.
+
 The CBOMkit library implements commonly used functions such as indexing and scanning source code for cryptographic assets. Currently we support the programming languages java and python. Per supported language there is an indexer and a scanner. The indexer walks a given directory tree (e.g., a cloned github repo) and identifies the project modules to be scanned. A project module consists of a set of source files that provide some common functionality and that may be published as an individual software package. The scanner scans the idenified project modules and produces a scan result object that contains the resulting CBOM and some scanning statistics.
 
 ### Considerations for Java Scanning
